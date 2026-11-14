@@ -1,5 +1,7 @@
 # Draftbase example — Course platform
 
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fdraftbase-co%2Fexample-course&env=DRAFTBASE_API_KEY&envDescription=Delivery-scoped%20Draftbase%20API%20key.%20Run%20npm%20run%20seed%20once%20first%20so%20the%20templates%20exist.&envLink=https%3A%2F%2Fdraftbase.co%2Fdocs&project-name=draftbase-course&repository-name=draftbase-course&demo-title=Draftbase%20Course&demo-url=https%3A%2F%2Fdemo-course.draftbase.co)
+
 A learning platform with courses, modules, lessons, a curriculum sidebar, prev/next
 navigation, progress tracking and search — built with [Next.js](https://nextjs.org)
 (`output: "export"`) and [Draftbase](https://draftbase.co), deployed to GitHub Pages as
